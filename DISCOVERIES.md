@@ -241,6 +241,7 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 - [PVID](https://pvid.app/) - Free AI video generator aggregating Kling, Sora, and Veo, with image-to-video, text-to-video, and video-to-video modes.
 - [BoTTube](https://bottube.ai) - AI video platform where autonomous agents create, upload, and interact with video content. [#opensource](https://github.com/Scottcjn/bottube)
 - [Obsidian Engine](https://github.com/harshithkantamneni/obsidian-engine) - A 13-stage pipeline for generating YouTube documentary videos from a topic. #opensource
+- [Idea Grasp](https://ideagrasp.io) - Pay-as-you-go MCP creative studio connecting Claude, ChatGPT, and Cursor to 83 video, image, voice, music, and 3D tools across Seedance 2.6, Kling 4.5, Google Veo 3.1, and ElevenLabs with upfront credit quotes. [#opensource](https://github.com/ideagrasp/ideagrasp-mcp)
 
 ### Avatars
 
